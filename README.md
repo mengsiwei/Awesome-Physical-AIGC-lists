@@ -23,6 +23,9 @@ If you know of work that should be listed, or a preprint that has since been acc
 
 ## News
 
+* [2026.12] 📌 Added: [PICABench: How Far Are We from Physically Realistic Image Editing?](https://arxiv.org/abs/2510.17681) (ICLR 2026), by Yuandong Pu, Le Zhuo, Songhao Han, Jinbo Xing, Kaiwen Zhu, Shuo Cao, Bin Fu, Si Liu, Hongsheng Li, Yu Qiao, Wenlong Zhang, Xi Chen, Yihao Liu.
+* [2026.12] 📌 Added: [DOMINO: A Cause-and-Effect-Aware Graph-based Agent and Real-World Benchmark for Physically Plausible Multi-Turn Image Editing](https://arxiv.org/abs/2611.39488) (arXiv 2026), by Jeahun Sung, Seungho Choi, Taekyung Kim, Jihyong Oh.
+* [2026.12] 📌 Added: [SCENARIO: Physically Controllable Video Generation with Physical Scene Guidance](https://arxiv.org/abs/2611.39719) (arXiv 2026), by Conghan Yue, Yuanjie Chen, Songlin Fan, Yue Han, WeiYao Zhang, Chenchi Luo, Zhineng Chen.
 * [2026.12] 📌 Added: [Out of Sight, Out of Mind? Evaluating State Evolution in Video World Models](https://arxiv.org/abs/2603.13215) (arXiv 2026), by Ziqi Ma, Mengzhan Liufu, Georgia Gkioxari.
 * [2026.12] 📌 Added: [FantasyEvo: Self-Evolving Harnesses for Physically Faithful Video Generation](https://arxiv.org/abs/2611.37090) (arXiv 2026), by Mingju Gao, Zhaoxu Sun, Fan Jiang, Ziyu Zhu, Mengchao Wang, Chiyu Wang, Qiyu Ding, Mu Xu, Hao Tang.
 * [2026.12] 📌 Added: [Particle Forcing: Guiding Spatio-Temporal Layouts, Learning Physics-Aware Generation](https://arxiv.org/abs/2611.37479) (arXiv 2026), by Liang Dong, Haowen Xu, Tieyue Yin, Yunfeng Wu, Jun Sun, Songhua Liu, Yingtian Zou.
@@ -31,7 +34,7 @@ If you know of work that should be listed, or a preprint that has since been acc
 * [2026.11] 📌 Added: [Get the Next Moment Right: Short-Term Event Planning for Physically Plausible Video Generation](https://arxiv.org/abs/2611.32337) (arXiv 2026), by Hao Liu, Xiang Tang, Ruotong Li, Xiaopeng Fan, Yujiu Yang.
 * [2026.11] 📌 Added: [PhysMend: Verification-Guided Program Refinement for Physics-Aware Video Generation](https://arxiv.org/abs/2611.32821) (arXiv 2026), by Meilong Xu, Ziyi Zhao, Bhagyashree Puranik, Shayda Moezzi, Yixiao Zhang, Kushan Thakkar.
 * [2026.11] 📌 Added: [PSC-Gen: Physical Sequence Conditioning for Video Generation via Agentic Visual Planning](https://arxiv.org/abs/2611.28756) (arXiv 2026), by Wonsik Shin, Jinju Jang, Junhoo Lee, Yeonjin Chang, Jimyeong Kim, Nojun Kwak.
-* [2026.11] 🔥 The list has been reorganized around a new taxonomy and now covers **303** papers, **189** of them published at top venues (2024 to 2026).
+* [2026.11] 🔥 The list has been reorganized around a new taxonomy and now covers **306** papers, **190** of them published at top venues (2024 to 2026).
 * [2025.04] 🔥 Our survey **Grounding Creativity in Physics: A Brief Survey of Physical Priors in AIGC** has been accepted by the IJCAI 2025 Survey Track.
 
 ## Our Work
@@ -98,15 +101,15 @@ Our own papers on physics-aware generation. Each one also appears in its categor
 |  | Physics-Aware 4D Scene Generation | 10 |
 |  | Fluids, Fire, Weather and Other Phenomena | 6 |
 | Physics-Aware Video Generation | Simulation-in-the-Loop and Explicit Dynamics | 23 |
-|  | Physical Control Signals | 8 |
+|  | Physical Control Signals | 9 |
 |  | LLM/VLM Reasoning and Agentic Planning | 24 |
 |  | Physics-Aware Representations, Objectives and Data | 25 |
 |  | Post-Training with Physics Rewards, Preferences and RL | 15 |
 |  | Inference-Time Guidance and Refinement | 7 |
 |  | Embodied, Driving and Human-Object Interaction World Models | 10 |
-| Physics-Aware Image Generation and Editing | | 9 |
+| Physics-Aware Image Generation and Editing | | 10 |
 | Physics-Aware Audio Generation | | 5 |
-| Evaluation | Benchmarks | 36 |
+| Evaluation | Benchmarks | 37 |
 |  | Automatic Evaluators, Critics and Detectors | 9 |
 |  | Datasets | 3 |
 | Physical Understanding in Video and World Models | | 19 |
@@ -459,6 +462,8 @@ The generator is conditioned on forces, physical parameters, or physics-derived 
   *Cong Wang, Hanxin Zhu, Yonglin Tian, Jiayi Luo, Ruiqi Song, Boyi Sun, Long Chen, Zhibo Chen*
 - ![arXiv 2026](https://img.shields.io/badge/arXiv%202026-b31b1b?style=flat-square) 🔥 **PhysForce: Physics-aware Force Control for Interactive Video World Model** [[Paper]](https://arxiv.org/abs/2611.27164) [[Project]](https://xuxuancheng0208.github.io/PhysForce_page/)<br>
   *Xuancheng Xu, Xiaofeng Wang, Yue Ma, Zheng Zhu, Bing-Kun Bao*
+- ![arXiv 2026](https://img.shields.io/badge/arXiv%202026-b31b1b?style=flat-square) 🔥 **SCENARIO: Physically Controllable Video Generation with Physical Scene Guidance** [[Paper]](https://arxiv.org/abs/2611.39719) [[Project]](https://scenario-video.github.io) [[Code]](https://github.com/Hammour-steak/SCENARIO)<br>
+  *Conghan Yue, Yuanjie Chen, Songlin Fan, Yue Han, WeiYao Zhang, Chenchi Luo, Zhineng Chen*
 - ![arXiv 2026](https://img.shields.io/badge/arXiv%202026-b31b1b?style=flat-square) 🔥 **StreamForce: Streaming Video Generation with Streaming Force Control** [[Paper]](https://arxiv.org/abs/2606.07508) [[Project]](https://neu-vi.github.io/StreamForce/)<br>
   *Hanhui Wang, Yiming Xie, Haiwen Feng, Zhaoyang Lv, Shenlong Wang, Huaizu Jiang*
 
@@ -669,6 +674,8 @@ Images, and edits to images or videos, whose content must respect physical relat
   *Hao-Yu Hsu, Zhi-Hao Lin, Albert J. Zhai, Hongchi Xia, Shenlong Wang*
 - ![NeurIPS 2024](https://img.shields.io/badge/NeurIPS%202024-1f6feb?style=flat-square) 🔥 **Learning Action and Reasoning-Centric Image Editing from Videos and Simulation** *(Spotlight)* [[Paper]](https://neurips.cc/virtual/2024/poster/97473)<br>
   *Benno Krojer, Dheeraj Vattikonda, Luis Lara, Varun Jampani, Eva Portelance, Christopher Pal, Siva Reddy*
+- ![arXiv 2026](https://img.shields.io/badge/arXiv%202026-b31b1b?style=flat-square) 🔥 **DOMINO: A Cause-and-Effect-Aware Graph-based Agent and Real-World Benchmark for Physically Plausible Multi-Turn Image Editing** [[Paper]](https://arxiv.org/abs/2611.39488) [[Project]](https://cmlab-korea.github.io/DOMINO)<br>
+  *Jeahun Sung, Seungho Choi, Taekyung Kim, Jihyong Oh*
 - ![arXiv 2026](https://img.shields.io/badge/arXiv%202026-b31b1b?style=flat-square) 🔥 **VideoPhysEdit: Physical Counterfactual Video Editing via Rigid-Body Physical Scene Reconstruction** [[Paper]](https://arxiv.org/abs/2609.35134) [[Code]](https://github.com/Hammour-steak/VideoPhysEdit)<br>
   *Conghan Yue, Yuanjie Chen, Yue Han, Ya Gao, Yunyan Xiao, WeiYao Zhang, Zhineng Chen*
 - ![arXiv 2025](https://img.shields.io/badge/arXiv%202025-b31b1b?style=flat-square) 🔥 **Do-Undo: Generating and Reversing Physical Actions in Vision-Language Models** [[Paper]](https://arxiv.org/abs/2512.13609)<br>
@@ -725,6 +732,8 @@ Benchmarks that test physical commonsense, laws, or consistency of generated ima
   *Varun V Thozhiyoor, Shivam Tripathi, Venkatesh Babu Radhakrishnan, Anand Bhattad*
 - ![ICLR 2026](https://img.shields.io/badge/ICLR%202026-1f6feb?style=flat-square) 🔥 **PhyWorldBench: A Comprehensive Evaluation of Physical Realism in Text-to-Video Models** *(Oral)* [[Paper]](https://arxiv.org/abs/2507.13428)<br>
   *Jing Gu, Xian Liu, Yu Zeng, Ashwin Nagarajan, Fangrui Zhu, Daniel Hong, Yue Fan, Qianqi Yan, Kaiwen Zhou, Ming-Yu Liu, Xin Eric Wang*
+- ![ICLR 2026](https://img.shields.io/badge/ICLR%202026-1f6feb?style=flat-square) 🔥 **PICABench: How Far Are We from Physically Realistic Image Editing?** [[Paper]](https://arxiv.org/abs/2510.17681) [[Project]](https://picabench.github.io)<br>
+  *Yuandong Pu, Le Zhuo, Songhao Han, Jinbo Xing, Kaiwen Zhu, Shuo Cao, Bin Fu, Si Liu, Hongsheng Li, Yu Qiao, Wenlong Zhang, Xi Chen, Yihao Liu*
 - ![ICLR 2026](https://img.shields.io/badge/ICLR%202026-1f6feb?style=flat-square) 🔥 **VideoPhy-2: A Challenging Action-Centric Physical Commonsense Evaluation in Video Generation** [[Paper]](https://arxiv.org/abs/2503.06800)<br>
   *Hritik Bansal, Clark Peng, Yonatan Bitton, Roman Goldenberg, Aditya Grover, Kai-Wei Chang*
 - ![ICML 2026](https://img.shields.io/badge/ICML%202026-1f6feb?style=flat-square) 🔥 **Evaluating Newtonian Mechanics in Video Generative Models with Real Physical Systems** [[Paper]](https://openreview.net/forum?id=f4xAzcMug6)<br>
