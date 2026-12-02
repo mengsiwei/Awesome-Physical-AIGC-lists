@@ -23,6 +23,7 @@ If you know of work that should be listed, or a preprint that has since been acc
 
 ## News
 
+* [2026.12] 📌 Added: [What if...? Interventional Resimulation of Physical Interactions from Video](https://arxiv.org/abs/2612.02444) (arXiv 2026), by Rui Zhang, Yuming Li, Yingbang Zang, Runwu Shi, Jiahang Cao, Mu Nan, Weijian Mai, Dafei Qin, Taku Komura, Andrew F. Luo.
 * [2026.12] 📌 Added: [PICABench: How Far Are We from Physically Realistic Image Editing?](https://arxiv.org/abs/2510.17681) (ICLR 2026), by Yuandong Pu, Le Zhuo, Songhao Han, Jinbo Xing, Kaiwen Zhu, Shuo Cao, Bin Fu, Si Liu, Hongsheng Li, Yu Qiao, Wenlong Zhang, Xi Chen, Yihao Liu.
 * [2026.12] 📌 Added: [DOMINO: A Cause-and-Effect-Aware Graph-based Agent and Real-World Benchmark for Physically Plausible Multi-Turn Image Editing](https://arxiv.org/abs/2611.39488) (arXiv 2026), by Jeahun Sung, Seungho Choi, Taekyung Kim, Jihyong Oh.
 * [2026.12] 📌 Added: [SCENARIO: Physically Controllable Video Generation with Physical Scene Guidance](https://arxiv.org/abs/2611.39719) (arXiv 2026), by Conghan Yue, Yuanjie Chen, Songlin Fan, Yue Han, WeiYao Zhang, Chenchi Luo, Zhineng Chen.
@@ -34,7 +35,7 @@ If you know of work that should be listed, or a preprint that has since been acc
 * [2026.11] 📌 Added: [Get the Next Moment Right: Short-Term Event Planning for Physically Plausible Video Generation](https://arxiv.org/abs/2611.32337) (arXiv 2026), by Hao Liu, Xiang Tang, Ruotong Li, Xiaopeng Fan, Yujiu Yang.
 * [2026.11] 📌 Added: [PhysMend: Verification-Guided Program Refinement for Physics-Aware Video Generation](https://arxiv.org/abs/2611.32821) (arXiv 2026), by Meilong Xu, Ziyi Zhao, Bhagyashree Puranik, Shayda Moezzi, Yixiao Zhang, Kushan Thakkar.
 * [2026.11] 📌 Added: [PSC-Gen: Physical Sequence Conditioning for Video Generation via Agentic Visual Planning](https://arxiv.org/abs/2611.28756) (arXiv 2026), by Wonsik Shin, Jinju Jang, Junhoo Lee, Yeonjin Chang, Jimyeong Kim, Nojun Kwak.
-* [2026.11] 🔥 The list has been reorganized around a new taxonomy and now covers **306** papers, **190** of them published at top venues (2024 to 2026).
+* [2026.11] 🔥 The list has been reorganized around a new taxonomy and now covers **307** papers, **190** of them published at top venues (2024 to 2026).
 * [2025.04] 🔥 Our survey **Grounding Creativity in Physics: A Brief Survey of Physical Priors in AIGC** has been accepted by the IJCAI 2025 Survey Track.
 
 ## Our Work
@@ -101,7 +102,7 @@ Our own papers on physics-aware generation. Each one also appears in its categor
 |  | Physics-Aware 4D Scene Generation | 10 |
 |  | Fluids, Fire, Weather and Other Phenomena | 6 |
 | Physics-Aware Video Generation | Simulation-in-the-Loop and Explicit Dynamics | 23 |
-|  | Physical Control Signals | 9 |
+|  | Physical Control Signals | 10 |
 |  | LLM/VLM Reasoning and Agentic Planning | 24 |
 |  | Physics-Aware Representations, Objectives and Data | 25 |
 |  | Post-Training with Physics Rewards, Preferences and RL | 15 |
@@ -466,6 +467,8 @@ The generator is conditioned on forces, physical parameters, or physics-derived 
   *Conghan Yue, Yuanjie Chen, Songlin Fan, Yue Han, WeiYao Zhang, Chenchi Luo, Zhineng Chen*
 - ![arXiv 2026](https://img.shields.io/badge/arXiv%202026-b31b1b?style=flat-square) 🔥 **StreamForce: Streaming Video Generation with Streaming Force Control** [[Paper]](https://arxiv.org/abs/2606.07508) [[Project]](https://neu-vi.github.io/StreamForce/)<br>
   *Hanhui Wang, Yiming Xie, Haiwen Feng, Zhaoyang Lv, Shenlong Wang, Huaizu Jiang*
+- ![arXiv 2026](https://img.shields.io/badge/arXiv%202026-b31b1b?style=flat-square) 🔥 **What if...? Interventional Resimulation of Physical Interactions from Video** [[Paper]](https://arxiv.org/abs/2612.02444) [[Code]](https://github.com/kiddoray/UATU)<br>
+  *Rui Zhang, Yuming Li, Yingbang Zang, Runwu Shi, Jiahang Cao, Mu Nan, Weijian Mai, Dafei Qin, Taku Komura, Andrew F. Luo*
 
 ### LLM/VLM Reasoning and Agentic Planning
 
