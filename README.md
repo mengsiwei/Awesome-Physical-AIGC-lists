@@ -888,6 +888,7 @@ Works that do not generate content themselves but supply physical supervision, a
 ## Related Awesome Lists
 
 - [Awesome-Code-World-Models](https://github.com/pinglmlcv/Awesome-Code-World-Models): code as the representation of world dynamics, including code-based physical simulation for video generation.
+- [Awesome Embodied AI](https://github.com/fendouai/awesome-embodied-ai): robotics resource index with simulation tools, robot-learning datasets, and world-model references.
 - [Awesome-Concept-Erasure](https://github.com/pinglmlcv/Awesome-Concept-Erasure): concept erasure and unlearning in generative models.
 - [Awesome-Physics-Cognition-based-Video-Generation](https://github.com/minnie-lin/Awesome-Physics-Cognition-based-Video-Generation): companion list of the physics cognition survey for video generation.
 - [Awesome-Physics-aware-Generation](https://github.com/BestJunYu/Awesome-Physics-aware-Generation): companion list of the Generative Physical AI in Vision survey.
