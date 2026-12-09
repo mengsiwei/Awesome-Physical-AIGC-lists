@@ -23,6 +23,7 @@ If you know of work that should be listed, or a preprint that has since been acc
 
 ## News
 
+* [2026.12] 📌 Added: [PhySpark: Physics-Aligned Post-Training for Video World Models](https://arxiv.org/abs/2612.08573) (arXiv 2026), by Deming Li, Shuang Wu, Yuke Zhu, Yilun Du, Hongyuan Yuan.
 * [2026.12] 📌 Added: [VidPhysOracle: Benchmarking Video World Models Against Physically Grounded Futures](https://arxiv.org/abs/2612.11319) (arXiv 2026), by Yihan Su, Yuhao Quan, Xiaoyu Xiao, Haoran Zhang, Xubo Yang, Tao Huang, Wei Li.
 * [2026.12] 📌 Added: [Physics First, Aesthetics Later: Efficient Inference-Time Reward Alignment for Video Generation](https://arxiv.org/abs/2612.11706) (arXiv 2026), by Zixiang Zhao, Yanfei Gong, Hyojun Go, Ping Liu, Konrad Schindler.
 * [2026.12] 📌 Added: [What if...? Interventional Resimulation of Physical Interactions from Video](https://arxiv.org/abs/2612.02444) (arXiv 2026), by Rui Zhang, Yuming Li, Yingbang Zang, Runwu Shi, Jiahang Cao, Mu Nan, Weijian Mai, Dafei Qin, Taku Komura, Andrew F. Luo.
@@ -37,7 +38,7 @@ If you know of work that should be listed, or a preprint that has since been acc
 * [2026.11] 📌 Added: [Get the Next Moment Right: Short-Term Event Planning for Physically Plausible Video Generation](https://arxiv.org/abs/2611.32337) (arXiv 2026), by Hao Liu, Xiang Tang, Ruotong Li, Xiaopeng Fan, Yujiu Yang.
 * [2026.11] 📌 Added: [PhysMend: Verification-Guided Program Refinement for Physics-Aware Video Generation](https://arxiv.org/abs/2611.32821) (arXiv 2026), by Meilong Xu, Ziyi Zhao, Bhagyashree Puranik, Shayda Moezzi, Yixiao Zhang, Kushan Thakkar.
 * [2026.11] 📌 Added: [PSC-Gen: Physical Sequence Conditioning for Video Generation via Agentic Visual Planning](https://arxiv.org/abs/2611.28756) (arXiv 2026), by Wonsik Shin, Jinju Jang, Junhoo Lee, Yeonjin Chang, Jimyeong Kim, Nojun Kwak.
-* [2026.11] 🔥 The list has been reorganized around a new taxonomy and now covers **309** papers, **190** of them published at top venues (2024 to 2026).
+* [2026.11] 🔥 The list has been reorganized around a new taxonomy and now covers **310** papers, **190** of them published at top venues (2024 to 2026).
 * [2025.04] 🔥 Our survey **Grounding Creativity in Physics: A Brief Survey of Physical Priors in AIGC** has been accepted by the IJCAI 2025 Survey Track.
 
 ## Our Work
@@ -106,7 +107,7 @@ Our own papers on physics-aware generation. Each one also appears in its categor
 | Physics-Aware Video Generation | Simulation-in-the-Loop and Explicit Dynamics | 23 |
 |  | Physical Control Signals | 10 |
 |  | LLM/VLM Reasoning and Agentic Planning | 24 |
-|  | Physics-Aware Representations, Objectives and Data | 25 |
+|  | Physics-Aware Representations, Objectives and Data | 26 |
 |  | Post-Training with Physics Rewards, Preferences and RL | 15 |
 |  | Inference-Time Guidance and Refinement | 8 |
 |  | Embodied, Driving and Human-Object Interaction World Models | 10 |
@@ -575,6 +576,8 @@ The generator itself is trained with physics-related representation alignment, a
   *Jingfeng Ou, Kun Wang, Rui Zhao, Jingwei Guan, Limin Wang, Chao Dong, Xingyu Zeng*
 - ![arXiv 2026](https://img.shields.io/badge/arXiv%202026-b31b1b?style=flat-square) 🔥 **PhysAlign: Physics-Coherent Image-to-Video Generation through Feature and 3D Representation Alignment** [[Paper]](https://arxiv.org/abs/2603.13770)<br>
   *Zhexiao Xiong, Yizhi Song, Liu He, Wei Xiong, Yu Yuan, Feng Qiao, Nathan Jacobs*
+- ![arXiv 2026](https://img.shields.io/badge/arXiv%202026-b31b1b?style=flat-square) 🔥 **PhySpark: Physics-Aligned Post-Training for Video World Models** [[Paper]](https://arxiv.org/abs/2612.08573)<br>
+  *Deming Li, Shuang Wu, Yuke Zhu, Yilun Du, Hongyuan Yuan*
 - ![arXiv 2026](https://img.shields.io/badge/arXiv%202026-b31b1b?style=flat-square) 🔥 **PhysVideo: Physically Plausible Video Generation with Cross-View Geometry Guidance** [[Paper]](https://arxiv.org/abs/2603.18639)<br>
   *Cong Wang, Hanxin Zhu, Xiao Tang, Jiayi Luo, Xin Jin, Long Chen, Zhibo Chen*
 - ![arXiv 2026](https://img.shields.io/badge/arXiv%202026-b31b1b?style=flat-square) 🔥 **Tempered Self-Similarity Alignment for Physically Plausible Video Generation** [[Paper]](https://arxiv.org/abs/2605.24962)<br>
