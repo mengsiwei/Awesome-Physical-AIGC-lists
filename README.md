@@ -23,6 +23,7 @@ If you know of work that should be listed, or a preprint that has since been acc
 
 ## News
 
+* [2026.12] 📌 Added: [Physics First, Aesthetics Later: Efficient Inference-Time Reward Alignment for Video Generation](https://arxiv.org/abs/2612.11706) (arXiv 2026), by Zixiang Zhao, Yanfei Gong, Hyojun Go, Ping Liu, Konrad Schindler.
 * [2026.12] 📌 Added: [What if...? Interventional Resimulation of Physical Interactions from Video](https://arxiv.org/abs/2612.02444) (arXiv 2026), by Rui Zhang, Yuming Li, Yingbang Zang, Runwu Shi, Jiahang Cao, Mu Nan, Weijian Mai, Dafei Qin, Taku Komura, Andrew F. Luo.
 * [2026.12] 📌 Added: [PICABench: How Far Are We from Physically Realistic Image Editing?](https://arxiv.org/abs/2510.17681) (ICLR 2026), by Yuandong Pu, Le Zhuo, Songhao Han, Jinbo Xing, Kaiwen Zhu, Shuo Cao, Bin Fu, Si Liu, Hongsheng Li, Yu Qiao, Wenlong Zhang, Xi Chen, Yihao Liu.
 * [2026.12] 📌 Added: [DOMINO: A Cause-and-Effect-Aware Graph-based Agent and Real-World Benchmark for Physically Plausible Multi-Turn Image Editing](https://arxiv.org/abs/2611.39488) (arXiv 2026), by Jeahun Sung, Seungho Choi, Taekyung Kim, Jihyong Oh.
@@ -35,7 +36,7 @@ If you know of work that should be listed, or a preprint that has since been acc
 * [2026.11] 📌 Added: [Get the Next Moment Right: Short-Term Event Planning for Physically Plausible Video Generation](https://arxiv.org/abs/2611.32337) (arXiv 2026), by Hao Liu, Xiang Tang, Ruotong Li, Xiaopeng Fan, Yujiu Yang.
 * [2026.11] 📌 Added: [PhysMend: Verification-Guided Program Refinement for Physics-Aware Video Generation](https://arxiv.org/abs/2611.32821) (arXiv 2026), by Meilong Xu, Ziyi Zhao, Bhagyashree Puranik, Shayda Moezzi, Yixiao Zhang, Kushan Thakkar.
 * [2026.11] 📌 Added: [PSC-Gen: Physical Sequence Conditioning for Video Generation via Agentic Visual Planning](https://arxiv.org/abs/2611.28756) (arXiv 2026), by Wonsik Shin, Jinju Jang, Junhoo Lee, Yeonjin Chang, Jimyeong Kim, Nojun Kwak.
-* [2026.11] 🔥 The list has been reorganized around a new taxonomy and now covers **307** papers, **190** of them published at top venues (2024 to 2026).
+* [2026.11] 🔥 The list has been reorganized around a new taxonomy and now covers **308** papers, **190** of them published at top venues (2024 to 2026).
 * [2025.04] 🔥 Our survey **Grounding Creativity in Physics: A Brief Survey of Physical Priors in AIGC** has been accepted by the IJCAI 2025 Survey Track.
 
 ## Our Work
@@ -106,7 +107,7 @@ Our own papers on physics-aware generation. Each one also appears in its categor
 |  | LLM/VLM Reasoning and Agentic Planning | 24 |
 |  | Physics-Aware Representations, Objectives and Data | 25 |
 |  | Post-Training with Physics Rewards, Preferences and RL | 15 |
-|  | Inference-Time Guidance and Refinement | 7 |
+|  | Inference-Time Guidance and Refinement | 8 |
 |  | Embodied, Driving and Human-Object Interaction World Models | 10 |
 | Physics-Aware Image Generation and Editing | | 10 |
 | Physics-Aware Audio Generation | | 5 |
@@ -627,6 +628,8 @@ Training-free steering at sampling time: noise selection, guidance, scoring, or 
   *Mariam Hassan, Kaouther Messaoud, Wuyang Li, Alexandre Alahi*
 - ![ICML 2026](https://img.shields.io/badge/ICML%202026-1f6feb?style=flat-square) 🔥 **Physics in 2-Steps: Locking Motion Priors Before Visual Refinement Erases Them** [[Paper]](https://openreview.net/forum?id=5f2hxtNqpM)<br>
   *Woojung Han, Seil Kang, Youngjun Jun, Min-Hung Chen, Fu-En Yang, Seong Jae Hwang*
+- ![arXiv 2026](https://img.shields.io/badge/arXiv%202026-b31b1b?style=flat-square) 🔥 **Physics First, Aesthetics Later: Efficient Inference-Time Reward Alignment for Video Generation** [[Paper]](https://arxiv.org/abs/2612.11706) [[Project]](https://pala-video.github.io)<br>
+  *Zixiang Zhao, Yanfei Gong, Hyojun Go, Ping Liu, Konrad Schindler*
 - ![arXiv 2026](https://img.shields.io/badge/arXiv%202026-b31b1b?style=flat-square) 🔥 **Seeking Physics in Diffusion Noise** [[Paper]](https://arxiv.org/abs/2603.14294) [[Project]](https://thegreatestcj.github.io/Physics-in-Noise)<br>
   *Chujun Tang, Lei Zhong, Fangqiang Ding*
 - ![arXiv 2026](https://img.shields.io/badge/arXiv%202026-b31b1b?style=flat-square) 🔥 **SPAR: Self-Referenced World-Model Rewards for Physical Alignment in Video Generation** [[Paper]](https://arxiv.org/abs/2611.31958) [[Project]](https://gavin-jy.github.io/spar-page/)<br>
