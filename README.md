@@ -23,6 +23,7 @@ If you know of work that should be listed, or a preprint that has since been acc
 
 ## News
 
+* [2026.12] 📌 Added: [VidPhysOracle: Benchmarking Video World Models Against Physically Grounded Futures](https://arxiv.org/abs/2612.11319) (arXiv 2026), by Yihan Su, Yuhao Quan, Xiaoyu Xiao, Haoran Zhang, Xubo Yang, Tao Huang, Wei Li.
 * [2026.12] 📌 Added: [Physics First, Aesthetics Later: Efficient Inference-Time Reward Alignment for Video Generation](https://arxiv.org/abs/2612.11706) (arXiv 2026), by Zixiang Zhao, Yanfei Gong, Hyojun Go, Ping Liu, Konrad Schindler.
 * [2026.12] 📌 Added: [What if...? Interventional Resimulation of Physical Interactions from Video](https://arxiv.org/abs/2612.02444) (arXiv 2026), by Rui Zhang, Yuming Li, Yingbang Zang, Runwu Shi, Jiahang Cao, Mu Nan, Weijian Mai, Dafei Qin, Taku Komura, Andrew F. Luo.
 * [2026.12] 📌 Added: [PICABench: How Far Are We from Physically Realistic Image Editing?](https://arxiv.org/abs/2510.17681) (ICLR 2026), by Yuandong Pu, Le Zhuo, Songhao Han, Jinbo Xing, Kaiwen Zhu, Shuo Cao, Bin Fu, Si Liu, Hongsheng Li, Yu Qiao, Wenlong Zhang, Xi Chen, Yihao Liu.
@@ -36,7 +37,7 @@ If you know of work that should be listed, or a preprint that has since been acc
 * [2026.11] 📌 Added: [Get the Next Moment Right: Short-Term Event Planning for Physically Plausible Video Generation](https://arxiv.org/abs/2611.32337) (arXiv 2026), by Hao Liu, Xiang Tang, Ruotong Li, Xiaopeng Fan, Yujiu Yang.
 * [2026.11] 📌 Added: [PhysMend: Verification-Guided Program Refinement for Physics-Aware Video Generation](https://arxiv.org/abs/2611.32821) (arXiv 2026), by Meilong Xu, Ziyi Zhao, Bhagyashree Puranik, Shayda Moezzi, Yixiao Zhang, Kushan Thakkar.
 * [2026.11] 📌 Added: [PSC-Gen: Physical Sequence Conditioning for Video Generation via Agentic Visual Planning](https://arxiv.org/abs/2611.28756) (arXiv 2026), by Wonsik Shin, Jinju Jang, Junhoo Lee, Yeonjin Chang, Jimyeong Kim, Nojun Kwak.
-* [2026.11] 🔥 The list has been reorganized around a new taxonomy and now covers **308** papers, **190** of them published at top venues (2024 to 2026).
+* [2026.11] 🔥 The list has been reorganized around a new taxonomy and now covers **309** papers, **190** of them published at top venues (2024 to 2026).
 * [2025.04] 🔥 Our survey **Grounding Creativity in Physics: A Brief Survey of Physical Priors in AIGC** has been accepted by the IJCAI 2025 Survey Track.
 
 ## Our Work
@@ -111,7 +112,7 @@ Our own papers on physics-aware generation. Each one also appears in its categor
 |  | Embodied, Driving and Human-Object Interaction World Models | 10 |
 | Physics-Aware Image Generation and Editing | | 10 |
 | Physics-Aware Audio Generation | | 5 |
-| Evaluation | Benchmarks | 37 |
+| Evaluation | Benchmarks | 38 |
 |  | Automatic Evaluators, Critics and Detectors | 9 |
 |  | Datasets | 3 |
 | Physical Understanding in Video and World Models | | 19 |
@@ -780,6 +781,8 @@ Benchmarks that test physical commonsense, laws, or consistency of generated ima
   *Xue Yang, Haonan Cai, Xinyu Hang, Zhimeng Huang, Xuanyi Liu, Chuanmin Jia, Siwei Ma*
 - ![arXiv 2026](https://img.shields.io/badge/arXiv%202026-b31b1b?style=flat-square) 🔥 **The Flip Test: Video World Models Fail to Learn the World State** [[Paper]](https://arxiv.org/abs/2611.19822) [[Project]](https://flip-test.github.io/)<br>
   *Mi Luo, Lijun Yu, Adams Wei Yu, Ang Cao, Baochen Sun, Ming-Hsuan Yang, Nan Hua, Yuan Hao, Alex Dimakis, Ya Xu, Ed H. Chi, Xuezhi Wang, Yinxiao Liu*
+- ![arXiv 2026](https://img.shields.io/badge/arXiv%202026-b31b1b?style=flat-square) 🔥 **VidPhysOracle: Benchmarking Video World Models Against Physically Grounded Futures** [[Paper]](https://arxiv.org/abs/2612.11319) [[Project]](https://syh555.github.io/VidPhysOracle-project) [[Code]](https://github.com/syh555/VidPhysOracle)<br>
+  *Yihan Su, Yuhao Quan, Xiaoyu Xiao, Haoran Zhang, Xubo Yang, Tao Huang, Wei Li*
 - ![arXiv 2025](https://img.shields.io/badge/arXiv%202025-b31b1b?style=flat-square) 🔥 **Physics IQ Benchmark: Do Generative Video Models Understand Physical Principles?** [[Paper]](https://arxiv.org/abs/2501.09038)<br>
   *Saman Motamed, Laura Culp, Kevin Swersky, Priyank Jaini, Robert Geirhos*
 - ![arXiv 2025](https://img.shields.io/badge/arXiv%202025-b31b1b?style=flat-square) 🔥 **T2VPhysBench: A First-Principles Benchmark for Physical Consistency in Text-to-Video Generation** [[Paper]](https://arxiv.org/abs/2505.00337)<br>
