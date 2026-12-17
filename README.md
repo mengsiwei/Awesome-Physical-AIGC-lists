@@ -23,6 +23,7 @@ If you know of work that should be listed, or a preprint that has since been acc
 
 ## News
 
+* [2026.12] 📌 Added: [HiDream Video: Advancing Physical and Causal Intelligence from Native Generation to Agentic, Programmable, and Interactive Worlds](https://arxiv.org/abs/2612.22396) (arXiv 2026), by Hao Ai, Qi Cai, Jingwen Chen, Yang Chen, Chengmin Gao, Zijian Gong, Dong Li, Yehao Li, Chang Liu, Tao Mei, Yingwei Pan, Yi Peng, Zhaofan Qiu, Zhen Shen, Leilei Shi, Liwu Xu, Jing Wang, Shipeng Wang, Yimeng Wang, Ting Yao, Kai Yu, Yiheng Zhang, Rui Zheng.
 * [2026.12] 📌 Added: [SoPhy: Physically Plausible Video Generation via Self-Distillation](https://arxiv.org/abs/2612.17344) (arXiv 2026), by Md Haider Zama, David Romero, Salman Khan, Ivan Laptev, Fabio Pizzati.
 * [2026.12] 📌 Added: [PhySpark: Physics-Aligned Post-Training for Video World Models](https://arxiv.org/abs/2612.08573) (arXiv 2026), by Deming Li, Shuang Wu, Yuke Zhu, Yilun Du, Hongyuan Yuan.
 * [2026.12] 📌 Added: [VidPhysOracle: Benchmarking Video World Models Against Physically Grounded Futures](https://arxiv.org/abs/2612.11319) (arXiv 2026), by Yihan Su, Yuhao Quan, Xiaoyu Xiao, Haoran Zhang, Xubo Yang, Tao Huang, Wei Li.
@@ -39,7 +40,7 @@ If you know of work that should be listed, or a preprint that has since been acc
 * [2026.11] 📌 Added: [Get the Next Moment Right: Short-Term Event Planning for Physically Plausible Video Generation](https://arxiv.org/abs/2611.32337) (arXiv 2026), by Hao Liu, Xiang Tang, Ruotong Li, Xiaopeng Fan, Yujiu Yang.
 * [2026.11] 📌 Added: [PhysMend: Verification-Guided Program Refinement for Physics-Aware Video Generation](https://arxiv.org/abs/2611.32821) (arXiv 2026), by Meilong Xu, Ziyi Zhao, Bhagyashree Puranik, Shayda Moezzi, Yixiao Zhang, Kushan Thakkar.
 * [2026.11] 📌 Added: [PSC-Gen: Physical Sequence Conditioning for Video Generation via Agentic Visual Planning](https://arxiv.org/abs/2611.28756) (arXiv 2026), by Wonsik Shin, Jinju Jang, Junhoo Lee, Yeonjin Chang, Jimyeong Kim, Nojun Kwak.
-* [2026.11] 🔥 The list has been reorganized around a new taxonomy and now covers **311** papers, **190** of them published at top venues (2024 to 2026).
+* [2026.11] 🔥 The list has been reorganized around a new taxonomy and now covers **312** papers, **190** of them published at top venues (2024 to 2026).
 * [2025.04] 🔥 Our survey **Grounding Creativity in Physics: A Brief Survey of Physical Priors in AIGC** has been accepted by the IJCAI 2025 Survey Track.
 
 ## Our Work
@@ -105,7 +106,7 @@ Our own papers on physics-aware generation. Each one also appears in its categor
 |  | Physics Distilled from Generative Priors | 9 |
 |  | Physics-Aware 4D Scene Generation | 10 |
 |  | Fluids, Fire, Weather and Other Phenomena | 6 |
-| Physics-Aware Video Generation | Simulation-in-the-Loop and Explicit Dynamics | 23 |
+| Physics-Aware Video Generation | Simulation-in-the-Loop and Explicit Dynamics | 24 |
 |  | Physical Control Signals | 10 |
 |  | LLM/VLM Reasoning and Agentic Planning | 24 |
 |  | Physics-Aware Representations, Objectives and Data | 27 |
@@ -432,6 +433,8 @@ An explicit simulator or a learned dynamics module produces the motion, and the 
   *Hao Jin, Haoran Xie*
 - ![Preprint 2026](https://img.shields.io/badge/Preprint%202026-b31b1b?style=flat-square) 🔥 **Counterfactual Simulation-Guided Physical Reasoning for Physics-Based Video Generation** [[Paper]](https://scholar.google.com/scholar?q=%22Counterfactual+Simulation-Guided+Physical+Reasoning+for+Physics-Based+Video+Generation%22)<br>
   *Authors not yet public*
+- ![arXiv 2026](https://img.shields.io/badge/arXiv%202026-b31b1b?style=flat-square) 🔥 **HiDream Video: Advancing Physical and Causal Intelligence from Native Generation to Agentic, Programmable, and Interactive Worlds** [[Paper]](https://arxiv.org/abs/2612.22396) [[Code]](https://github.com/HiDream-ai/API-World)<br>
+  *Hao Ai, Qi Cai, Jingwen Chen, Yang Chen, Chengmin Gao, Zijian Gong, Dong Li, Yehao Li, Chang Liu, Tao Mei, Yingwei Pan, Yi Peng, Zhaofan Qiu, Zhen Shen, Leilei Shi, Liwu Xu, Jing Wang, Shipeng Wang, Yimeng Wang, Ting Yao, Kai Yu, Yiheng Zhang, Rui Zheng*
 - ![arXiv 2026](https://img.shields.io/badge/arXiv%202026-b31b1b?style=flat-square) 🔥 **IMPACT: Image-Conditioned Motion with Physics-Aware Collision and Trajectory Guidance for Video Generation** [[Paper]](https://arxiv.org/abs/2611.01372)<br>
   *Shiwei Yang, Yunlong Yu, Zhao Wang, Jungong Han*
 - ![arXiv 2026](https://img.shields.io/badge/arXiv%202026-b31b1b?style=flat-square) 🔥 **Particle Forcing: Guiding Spatio-Temporal Layouts, Learning Physics-Aware Generation** [[Paper]](https://arxiv.org/abs/2611.37479)<br>
