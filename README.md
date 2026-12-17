@@ -23,6 +23,7 @@ If you know of work that should be listed, or a preprint that has since been acc
 
 ## News
 
+* [2026.12] 📌 Added: [Chain-of-World: Video Editing Where the World Follows the Laws of Physics](https://arxiv.org/abs/2612.26047) (arXiv 2026), by Zikang Wang, Zhao Wang, Zhengtao Wu, Zihao Pan, Zhengrong Yue, Xiangyu Zeng, Wei Li, Bo Zheng, Yali Wang, Mengting Chen.
 * [2026.12] 📌 Added: [HiDream Video: Advancing Physical and Causal Intelligence from Native Generation to Agentic, Programmable, and Interactive Worlds](https://arxiv.org/abs/2612.22396) (arXiv 2026), by Hao Ai, Qi Cai, Jingwen Chen, Yang Chen, Chengmin Gao, Zijian Gong, Dong Li, Yehao Li, Chang Liu, Tao Mei, Yingwei Pan, Yi Peng, Zhaofan Qiu, Zhen Shen, Leilei Shi, Liwu Xu, Jing Wang, Shipeng Wang, Yimeng Wang, Ting Yao, Kai Yu, Yiheng Zhang, Rui Zheng.
 * [2026.12] 📌 Added: [SoPhy: Physically Plausible Video Generation via Self-Distillation](https://arxiv.org/abs/2612.17344) (arXiv 2026), by Md Haider Zama, David Romero, Salman Khan, Ivan Laptev, Fabio Pizzati.
 * [2026.12] 📌 Added: [PhySpark: Physics-Aligned Post-Training for Video World Models](https://arxiv.org/abs/2612.08573) (arXiv 2026), by Deming Li, Shuang Wu, Yuke Zhu, Yilun Du, Hongyuan Yuan.
@@ -40,7 +41,7 @@ If you know of work that should be listed, or a preprint that has since been acc
 * [2026.11] 📌 Added: [Get the Next Moment Right: Short-Term Event Planning for Physically Plausible Video Generation](https://arxiv.org/abs/2611.32337) (arXiv 2026), by Hao Liu, Xiang Tang, Ruotong Li, Xiaopeng Fan, Yujiu Yang.
 * [2026.11] 📌 Added: [PhysMend: Verification-Guided Program Refinement for Physics-Aware Video Generation](https://arxiv.org/abs/2611.32821) (arXiv 2026), by Meilong Xu, Ziyi Zhao, Bhagyashree Puranik, Shayda Moezzi, Yixiao Zhang, Kushan Thakkar.
 * [2026.11] 📌 Added: [PSC-Gen: Physical Sequence Conditioning for Video Generation via Agentic Visual Planning](https://arxiv.org/abs/2611.28756) (arXiv 2026), by Wonsik Shin, Jinju Jang, Junhoo Lee, Yeonjin Chang, Jimyeong Kim, Nojun Kwak.
-* [2026.11] 🔥 The list has been reorganized around a new taxonomy and now covers **312** papers, **190** of them published at top venues (2024 to 2026).
+* [2026.11] 🔥 The list has been reorganized around a new taxonomy and now covers **313** papers, **190** of them published at top venues (2024 to 2026).
 * [2025.04] 🔥 Our survey **Grounding Creativity in Physics: A Brief Survey of Physical Priors in AIGC** has been accepted by the IJCAI 2025 Survey Track.
 
 ## Our Work
@@ -113,7 +114,7 @@ Our own papers on physics-aware generation. Each one also appears in its categor
 |  | Post-Training with Physics Rewards, Preferences and RL | 15 |
 |  | Inference-Time Guidance and Refinement | 8 |
 |  | Embodied, Driving and Human-Object Interaction World Models | 10 |
-| Physics-Aware Image Generation and Editing | | 10 |
+| Physics-Aware Image Generation and Editing | | 11 |
 | Physics-Aware Audio Generation | | 5 |
 | Evaluation | Benchmarks | 38 |
 |  | Automatic Evaluators, Critics and Detectors | 9 |
@@ -690,6 +691,8 @@ Images, and edits to images or videos, whose content must respect physical relat
   *Hao-Yu Hsu, Zhi-Hao Lin, Albert J. Zhai, Hongchi Xia, Shenlong Wang*
 - ![NeurIPS 2024](https://img.shields.io/badge/NeurIPS%202024-1f6feb?style=flat-square) 🔥 **Learning Action and Reasoning-Centric Image Editing from Videos and Simulation** *(Spotlight)* [[Paper]](https://neurips.cc/virtual/2024/poster/97473)<br>
   *Benno Krojer, Dheeraj Vattikonda, Luis Lara, Varun Jampani, Eva Portelance, Christopher Pal, Siva Reddy*
+- ![arXiv 2026](https://img.shields.io/badge/arXiv%202026-b31b1b?style=flat-square) 🔥 **Chain-of-World: Video Editing Where the World Follows the Laws of Physics** [[Paper]](https://arxiv.org/abs/2612.26047) [[Code]](https://github.com/SpXace/Chain-of-World)<br>
+  *Zikang Wang, Zhao Wang, Zhengtao Wu, Zihao Pan, Zhengrong Yue, Xiangyu Zeng, Wei Li, Bo Zheng, Yali Wang, Mengting Chen*
 - ![arXiv 2026](https://img.shields.io/badge/arXiv%202026-b31b1b?style=flat-square) 🔥 **DOMINO: A Cause-and-Effect-Aware Graph-based Agent and Real-World Benchmark for Physically Plausible Multi-Turn Image Editing** [[Paper]](https://arxiv.org/abs/2611.39488) [[Project]](https://cmlab-korea.github.io/DOMINO)<br>
   *Jeahun Sung, Seungho Choi, Taekyung Kim, Jihyong Oh*
 - ![arXiv 2026](https://img.shields.io/badge/arXiv%202026-b31b1b?style=flat-square) 🔥 **VideoPhysEdit: Physical Counterfactual Video Editing via Rigid-Body Physical Scene Reconstruction** [[Paper]](https://arxiv.org/abs/2609.35134) [[Code]](https://github.com/Hammour-steak/VideoPhysEdit)<br>
