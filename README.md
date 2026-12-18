@@ -23,6 +23,7 @@ If you know of work that should be listed, or a preprint that has since been acc
 
 ## News
 
+* [2026.12] 📌 Added: [OctoPhys: Orthogonal Disentanglement of Concurrent Events for Physically Plausible Video Generation](https://arxiv.org/abs/2612.29445) (arXiv 2026), by Tahira Kazimi, Connor Dunlop, Shubhankar Borse, Munawar Hayat, Fatih Porikli, Pinar Yanardag.
 * [2026.12] 📌 Added: [Chain-of-World: Video Editing Where the World Follows the Laws of Physics](https://arxiv.org/abs/2612.26047) (arXiv 2026), by Zikang Wang, Zhao Wang, Zhengtao Wu, Zihao Pan, Zhengrong Yue, Xiangyu Zeng, Wei Li, Bo Zheng, Yali Wang, Mengting Chen.
 * [2026.12] 📌 Added: [HiDream Video: Advancing Physical and Causal Intelligence from Native Generation to Agentic, Programmable, and Interactive Worlds](https://arxiv.org/abs/2612.22396) (arXiv 2026), by Hao Ai, Qi Cai, Jingwen Chen, Yang Chen, Chengmin Gao, Zijian Gong, Dong Li, Yehao Li, Chang Liu, Tao Mei, Yingwei Pan, Yi Peng, Zhaofan Qiu, Zhen Shen, Leilei Shi, Liwu Xu, Jing Wang, Shipeng Wang, Yimeng Wang, Ting Yao, Kai Yu, Yiheng Zhang, Rui Zheng.
 * [2026.12] 📌 Added: [SoPhy: Physically Plausible Video Generation via Self-Distillation](https://arxiv.org/abs/2612.17344) (arXiv 2026), by Md Haider Zama, David Romero, Salman Khan, Ivan Laptev, Fabio Pizzati.
@@ -41,7 +42,7 @@ If you know of work that should be listed, or a preprint that has since been acc
 * [2026.11] 📌 Added: [Get the Next Moment Right: Short-Term Event Planning for Physically Plausible Video Generation](https://arxiv.org/abs/2611.32337) (arXiv 2026), by Hao Liu, Xiang Tang, Ruotong Li, Xiaopeng Fan, Yujiu Yang.
 * [2026.11] 📌 Added: [PhysMend: Verification-Guided Program Refinement for Physics-Aware Video Generation](https://arxiv.org/abs/2611.32821) (arXiv 2026), by Meilong Xu, Ziyi Zhao, Bhagyashree Puranik, Shayda Moezzi, Yixiao Zhang, Kushan Thakkar.
 * [2026.11] 📌 Added: [PSC-Gen: Physical Sequence Conditioning for Video Generation via Agentic Visual Planning](https://arxiv.org/abs/2611.28756) (arXiv 2026), by Wonsik Shin, Jinju Jang, Junhoo Lee, Yeonjin Chang, Jimyeong Kim, Nojun Kwak.
-* [2026.11] 🔥 The list has been reorganized around a new taxonomy and now covers **313** papers, **190** of them published at top venues (2024 to 2026).
+* [2026.11] 🔥 The list has been reorganized around a new taxonomy and now covers **314** papers, **190** of them published at top venues (2024 to 2026).
 * [2025.04] 🔥 Our survey **Grounding Creativity in Physics: A Brief Survey of Physical Priors in AIGC** has been accepted by the IJCAI 2025 Survey Track.
 
 ## Our Work
@@ -110,7 +111,7 @@ Our own papers on physics-aware generation. Each one also appears in its categor
 | Physics-Aware Video Generation | Simulation-in-the-Loop and Explicit Dynamics | 24 |
 |  | Physical Control Signals | 10 |
 |  | LLM/VLM Reasoning and Agentic Planning | 24 |
-|  | Physics-Aware Representations, Objectives and Data | 27 |
+|  | Physics-Aware Representations, Objectives and Data | 28 |
 |  | Post-Training with Physics Rewards, Preferences and RL | 15 |
 |  | Inference-Time Guidance and Refinement | 8 |
 |  | Embodied, Driving and Human-Object Interaction World Models | 10 |
@@ -577,6 +578,8 @@ The generator itself is trained with physics-related representation alignment, a
   *Yansong Liu, Litong Gong, Weijie Li, Tiezheng Ge, Ming Zeng*
 - ![arXiv 2026](https://img.shields.io/badge/arXiv%202026-b31b1b?style=flat-square) 🔥 **MMPhysVideo: Physically Plausible Video Generation Through Joint RGB-Perception Modeling** [[Paper]](https://arxiv.org/abs/2604.02817)<br>
   *Shubo Lin, Xuanyang Zhang, Wei Cheng, Weiming Hu, Gang Yu, Jin Gao*
+- ![arXiv 2026](https://img.shields.io/badge/arXiv%202026-b31b1b?style=flat-square) 🔥 **OctoPhys: Orthogonal Disentanglement of Concurrent Events for Physically Plausible Video Generation** [[Paper]](https://arxiv.org/abs/2612.29445) [[Project]](https://octophys.github.io/)<br>
+  *Tahira Kazimi, Connor Dunlop, Shubhankar Borse, Munawar Hayat, Fatih Porikli, Pinar Yanardag*
 - ![arXiv 2026](https://img.shields.io/badge/arXiv%202026-b31b1b?style=flat-square) 🔥 **Phase-Aware Video Generation for Physics-Grounded Dynamics and Interactions** [[Paper]](https://arxiv.org/abs/2610.11791)<br>
   *Jingfeng Ou, Kun Wang, Rui Zhao, Jingwei Guan, Limin Wang, Chao Dong, Xingyu Zeng*
 - ![arXiv 2026](https://img.shields.io/badge/arXiv%202026-b31b1b?style=flat-square) 🔥 **PhysAlign: Physics-Coherent Image-to-Video Generation through Feature and 3D Representation Alignment** [[Paper]](https://arxiv.org/abs/2603.13770)<br>
