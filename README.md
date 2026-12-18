@@ -23,6 +23,8 @@ If you know of work that should be listed, or a preprint that has since been acc
 
 ## News
 
+* [2026.12] 📌 Added: [PhyState: From RGB to Physics-Grounded 4D Latent World Models](https://arxiv.org/abs/2612.28870) (arXiv 2026), by Yuqun Wu, Vikram Voleti, Mallikarjun Byrasandra Ramalinga Reddy, Henry Che, Wei Cao, Derek Hoiem, Shenlong Wang, Shimon Vainer, Mark Boss.
+* [2026.12] 📌 Added: [Phy-Judger: Learned Physics Rewards for Joint Prompt and Video RL](https://arxiv.org/abs/2612.28916) (arXiv 2026), by Hui Li, Jun Dan, Chaojie Mao, Yiyi Liao, Yu Liu, Siyu Zhu.
 * [2026.12] 📌 Added: [OctoPhys: Orthogonal Disentanglement of Concurrent Events for Physically Plausible Video Generation](https://arxiv.org/abs/2612.29445) (arXiv 2026), by Tahira Kazimi, Connor Dunlop, Shubhankar Borse, Munawar Hayat, Fatih Porikli, Pinar Yanardag.
 * [2026.12] 📌 Added: [Chain-of-World: Video Editing Where the World Follows the Laws of Physics](https://arxiv.org/abs/2612.26047) (arXiv 2026), by Zikang Wang, Zhao Wang, Zhengtao Wu, Zihao Pan, Zhengrong Yue, Xiangyu Zeng, Wei Li, Bo Zheng, Yali Wang, Mengting Chen.
 * [2026.12] 📌 Added: [HiDream Video: Advancing Physical and Causal Intelligence from Native Generation to Agentic, Programmable, and Interactive Worlds](https://arxiv.org/abs/2612.22396) (arXiv 2026), by Hao Ai, Qi Cai, Jingwen Chen, Yang Chen, Chengmin Gao, Zijian Gong, Dong Li, Yehao Li, Chang Liu, Tao Mei, Yingwei Pan, Yi Peng, Zhaofan Qiu, Zhen Shen, Leilei Shi, Liwu Xu, Jing Wang, Shipeng Wang, Yimeng Wang, Ting Yao, Kai Yu, Yiheng Zhang, Rui Zheng.
@@ -42,7 +44,7 @@ If you know of work that should be listed, or a preprint that has since been acc
 * [2026.11] 📌 Added: [Get the Next Moment Right: Short-Term Event Planning for Physically Plausible Video Generation](https://arxiv.org/abs/2611.32337) (arXiv 2026), by Hao Liu, Xiang Tang, Ruotong Li, Xiaopeng Fan, Yujiu Yang.
 * [2026.11] 📌 Added: [PhysMend: Verification-Guided Program Refinement for Physics-Aware Video Generation](https://arxiv.org/abs/2611.32821) (arXiv 2026), by Meilong Xu, Ziyi Zhao, Bhagyashree Puranik, Shayda Moezzi, Yixiao Zhang, Kushan Thakkar.
 * [2026.11] 📌 Added: [PSC-Gen: Physical Sequence Conditioning for Video Generation via Agentic Visual Planning](https://arxiv.org/abs/2611.28756) (arXiv 2026), by Wonsik Shin, Jinju Jang, Junhoo Lee, Yeonjin Chang, Jimyeong Kim, Nojun Kwak.
-* [2026.11] 🔥 The list has been reorganized around a new taxonomy and now covers **314** papers, **190** of them published at top venues (2024 to 2026).
+* [2026.11] 🔥 The list has been reorganized around a new taxonomy and now covers **316** papers, **190** of them published at top venues (2024 to 2026).
 * [2025.04] 🔥 Our survey **Grounding Creativity in Physics: A Brief Survey of Physical Priors in AIGC** has been accepted by the IJCAI 2025 Survey Track.
 
 ## Our Work
@@ -106,13 +108,13 @@ Our own papers on physics-aware generation. Each one also appears in its categor
 | Physics-Grounded 3D and 4D Dynamics | Simulation-Integrated 3D Representations | 21 |
 |  | Physical Property Estimation from Videos | 31 |
 |  | Physics Distilled from Generative Priors | 9 |
-|  | Physics-Aware 4D Scene Generation | 10 |
+|  | Physics-Aware 4D Scene Generation | 11 |
 |  | Fluids, Fire, Weather and Other Phenomena | 6 |
 | Physics-Aware Video Generation | Simulation-in-the-Loop and Explicit Dynamics | 24 |
 |  | Physical Control Signals | 10 |
 |  | LLM/VLM Reasoning and Agentic Planning | 24 |
 |  | Physics-Aware Representations, Objectives and Data | 28 |
-|  | Post-Training with Physics Rewards, Preferences and RL | 15 |
+|  | Post-Training with Physics Rewards, Preferences and RL | 16 |
 |  | Inference-Time Guidance and Refinement | 8 |
 |  | Embodied, Driving and Human-Object Interaction World Models | 10 |
 | Physics-Aware Image Generation and Editing | | 11 |
@@ -369,6 +371,8 @@ Generation of dynamic 3D scenes (multi-object, long-horizon, or action-condition
   *Hongxin Zhang, Chunru Lin, Junyan Li, Zhou Xian, Tsun-Hsuan Wang, Chuang Gan*
 - ![arXiv 2026](https://img.shields.io/badge/arXiv%202026-b31b1b?style=flat-square) 🔥 **Phys4D: Fine-Grained Physics-Consistent 4D Modeling from Video Diffusion** [[Paper]](https://arxiv.org/abs/2603.03485)<br>
   *Haoran Lu, Shang Wu, Songling Liu, Jianshu Zhang, Maojiang Su, Guo Ye, Chenwei Xu, Lie Lu, Pranav Maneriker, Fan Du, Zhaoran Wang, Han Liu*
+- ![arXiv 2026](https://img.shields.io/badge/arXiv%202026-b31b1b?style=flat-square) 🔥 **PhyState: From RGB to Physics-Grounded 4D Latent World Models** [[Paper]](https://arxiv.org/abs/2612.28870) [[Project]](https://phystate.github.io/)<br>
+  *Yuqun Wu, Vikram Voleti, Mallikarjun Byrasandra Ramalinga Reddy, Henry Che, Wei Cao, Derek Hoiem, Shenlong Wang, Shimon Vainer, Mark Boss*
 - ![arXiv 2026](https://img.shields.io/badge/arXiv%202026-b31b1b?style=flat-square) 🔥 **Resonance4D: Frequency-Domain Motion Supervision for Preset-Free Physical Parameter Learning in 4D Dynamic Physical Scene Simulation** [[Paper]](https://arxiv.org/abs/2604.01994)<br>
   *Changshe Zhang, Jie Feng, Siyu Chen, Guanbin Li, Ronghua Shang, Junpeng Zhang*
 - ![arXiv 2024](https://img.shields.io/badge/arXiv%202024-b31b1b?style=flat-square) 🔥 **Phy124: Fast Physics-Driven 4D Content Generation from a Single Image** [[Paper]](https://arxiv.org/abs/2409.07179)<br>
@@ -619,6 +623,8 @@ Fine-tuning with physics-aware rewards, preference optimization (DPO and variant
   *Chenyu Li, Oscar Michel, Xichen Pan, Sainan Liu, Mike Roberts, Saining Xie*
 - ![arXiv 2026](https://img.shields.io/badge/arXiv%202026-b31b1b?style=flat-square) 🔥 **DiReCT: Disentangled Regularization of Contrastive Trajectories for Physics-Refined Video Generation** [[Paper]](https://arxiv.org/abs/2603.25931)<br>
   *Abolfazl Meyarian, Amin Karimi Monsefi, Rajiv Ramnath, Ser-Nam Lim*
+- ![arXiv 2026](https://img.shields.io/badge/arXiv%202026-b31b1b?style=flat-square) 🔥 **Phy-Judger: Learned Physics Rewards for Joint Prompt and Video RL** [[Paper]](https://arxiv.org/abs/2612.28916) [[Project]](https://crystallee-ai.github.io/Phy-judger-pages/)<br>
+  *Hui Li, Jun Dan, Chaojie Mao, Yiyi Liao, Yu Liu, Siyu Zhu*
 - ![arXiv 2025](https://img.shields.io/badge/arXiv%202025-b31b1b?style=flat-square) 🔥 **PhysCorr: Dual-Reward DPO for Physics-Constrained Text-to-Video Generation with Automated Preference Selection** [[Paper]](https://arxiv.org/abs/2511.03997)<br>
   *Peiyao Wang, Weining Wang, Qi Li*
 - ![arXiv 2025](https://img.shields.io/badge/arXiv%202025-b31b1b?style=flat-square) 🔥 **PhysMaster: Mastering Physical Representation for Video Generation via Reinforcement Learning** [[Paper]](https://arxiv.org/abs/2510.13809)<br>
