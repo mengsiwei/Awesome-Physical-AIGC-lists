@@ -23,6 +23,8 @@ If you know of work that should be listed, or a preprint that has since been acc
 
 ## News
 
+* [2026.12] 📌 Added: [PhysEvent: Learning Physical Dynamics from Privileged Event Observations](https://arxiv.org/abs/2612.30109) (arXiv 2026), by Shuo Zhang, Tianlin Zhang, Guiqin Zhao, Hengtong Hu, Biyang Liu, Jianxin Huang, Yifei Qian, Fengxiang Yang, Yang Cai, Kongming Liang, Zhanyu Ma.
+* [2026.12] 📌 Added: [EnactPhys: Executing Evolving Physical Processes in Video Diffusion](https://arxiv.org/abs/2612.29952) (ICLR 2027), by Zhaoyi Zhang, Sitong Fang, Jiayi Zhou, Yaodong Yang, Juntao Dai, Jiaming Ji, Boyuan Chen.
 * [2026.12] 📌 Added: [PhyState: From RGB to Physics-Grounded 4D Latent World Models](https://arxiv.org/abs/2612.28870) (arXiv 2026), by Yuqun Wu, Vikram Voleti, Mallikarjun Byrasandra Ramalinga Reddy, Henry Che, Wei Cao, Derek Hoiem, Shenlong Wang, Shimon Vainer, Mark Boss.
 * [2026.12] 📌 Added: [Phy-Judger: Learned Physics Rewards for Joint Prompt and Video RL](https://arxiv.org/abs/2612.28916) (arXiv 2026), by Hui Li, Jun Dan, Chaojie Mao, Yiyi Liao, Yu Liu, Siyu Zhu.
 * [2026.12] 📌 Added: [OctoPhys: Orthogonal Disentanglement of Concurrent Events for Physically Plausible Video Generation](https://arxiv.org/abs/2612.29445) (arXiv 2026), by Tahira Kazimi, Connor Dunlop, Shubhankar Borse, Munawar Hayat, Fatih Porikli, Pinar Yanardag.
@@ -44,7 +46,7 @@ If you know of work that should be listed, or a preprint that has since been acc
 * [2026.11] 📌 Added: [Get the Next Moment Right: Short-Term Event Planning for Physically Plausible Video Generation](https://arxiv.org/abs/2611.32337) (arXiv 2026), by Hao Liu, Xiang Tang, Ruotong Li, Xiaopeng Fan, Yujiu Yang.
 * [2026.11] 📌 Added: [PhysMend: Verification-Guided Program Refinement for Physics-Aware Video Generation](https://arxiv.org/abs/2611.32821) (arXiv 2026), by Meilong Xu, Ziyi Zhao, Bhagyashree Puranik, Shayda Moezzi, Yixiao Zhang, Kushan Thakkar.
 * [2026.11] 📌 Added: [PSC-Gen: Physical Sequence Conditioning for Video Generation via Agentic Visual Planning](https://arxiv.org/abs/2611.28756) (arXiv 2026), by Wonsik Shin, Jinju Jang, Junhoo Lee, Yeonjin Chang, Jimyeong Kim, Nojun Kwak.
-* [2026.11] 🔥 The list has been reorganized around a new taxonomy and now covers **316** papers, **190** of them published at top venues (2024 to 2026).
+* [2026.11] 🔥 The list has been reorganized around a new taxonomy and now covers **318** papers, **191** of them published at top venues (2024 to 2027).
 * [2025.04] 🔥 Our survey **Grounding Creativity in Physics: A Brief Survey of Physical Priors in AIGC** has been accepted by the IJCAI 2025 Survey Track.
 
 ## Our Work
@@ -64,7 +66,7 @@ Our own papers on physics-aware generation. Each one also appears in its categor
 
 - **In scope:** generation whose output must respect physical dynamics or mechanics (motion, forces, materials, contact, fluids), the evaluation of such generation, and analyses of what video and world models know about physics.
 - **Out of scope:** physically-based rendering and relighting, scientific machine learning (PDE solvers, neural operators), physics-based character control, and LLM-only physics question answering.
-- **Inclusion:** papers published at top venues from 2024 to 2026, plus arXiv preprints (2024 to 2026). Blue badges mark peer-reviewed venues, gray badges mark workshops, posters and findings tracks, and red badges mark preprints. Within each category, papers are sorted by venue tier and then by year (newest first).
+- **Inclusion:** papers published at top venues from 2024 to 2027, plus arXiv preprints (2024 to 2027). Blue badges mark peer-reviewed venues, gray badges mark workshops, posters and findings tracks, and red badges mark preprints. Within each category, papers are sorted by venue tier and then by year (newest first).
 - **Related work:** papers that do not generate content but provide physical supervision, annotations, or understanding benchmarks useful for physics-aware generation are listed in a separate final section and are not counted in the totals.
 
 ## Contents
@@ -111,9 +113,9 @@ Our own papers on physics-aware generation. Each one also appears in its categor
 |  | Physics-Aware 4D Scene Generation | 11 |
 |  | Fluids, Fire, Weather and Other Phenomena | 6 |
 | Physics-Aware Video Generation | Simulation-in-the-Loop and Explicit Dynamics | 24 |
-|  | Physical Control Signals | 10 |
+|  | Physical Control Signals | 11 |
 |  | LLM/VLM Reasoning and Agentic Planning | 24 |
-|  | Physics-Aware Representations, Objectives and Data | 28 |
+|  | Physics-Aware Representations, Objectives and Data | 29 |
 |  | Post-Training with Physics Rewards, Preferences and RL | 16 |
 |  | Inference-Time Guidance and Refinement | 8 |
 |  | Embodied, Driving and Human-Object Interaction World Models | 10 |
@@ -462,6 +464,8 @@ An explicit simulator or a learned dynamics module produces the motion, and the 
 
 The generator is conditioned on forces, physical parameters, or physics-derived flow.
 
+- ![ICLR 2027](https://img.shields.io/badge/ICLR%202027-1f6feb?style=flat-square) 🔥 **EnactPhys: Executing Evolving Physical Processes in Video Diffusion** [[Paper]](https://arxiv.org/abs/2612.29952) [[Project]](https://enactphys.github.io/)<br>
+  *Zhaoyi Zhang, Sitong Fang, Jiayi Zhou, Yaodong Yang, Juntao Dai, Jiaming Ji, Boyuan Chen*
 - ![CVPR 2026](https://img.shields.io/badge/CVPR%202026-1f6feb?style=flat-square) 🔥 **GoalForce: Teaching Video Models to Accomplish Physics-Conditioned Goals** [[Paper]](https://arxiv.org/abs/2601.05848)<br>
   *Nate Gillman, Yinghua Zhou, Zitian Tang, Evan Luo, Arjan Chakravarthy, Daksh Aggarwal, Michael Freeman, Charles Herrmann, Chen Sun*
 - ![CVPR 2026](https://img.shields.io/badge/CVPR%202026-1f6feb?style=flat-square) 🔥 **PhyCo: Learning Controllable Physical Priors for Generative Motion** [[Paper]](https://arxiv.org/abs/2604.28169)<br>
@@ -588,6 +592,8 @@ The generator itself is trained with physics-related representation alignment, a
   *Jingfeng Ou, Kun Wang, Rui Zhao, Jingwei Guan, Limin Wang, Chao Dong, Xingyu Zeng*
 - ![arXiv 2026](https://img.shields.io/badge/arXiv%202026-b31b1b?style=flat-square) 🔥 **PhysAlign: Physics-Coherent Image-to-Video Generation through Feature and 3D Representation Alignment** [[Paper]](https://arxiv.org/abs/2603.13770)<br>
   *Zhexiao Xiong, Yizhi Song, Liu He, Wei Xiong, Yu Yuan, Feng Qiao, Nathan Jacobs*
+- ![arXiv 2026](https://img.shields.io/badge/arXiv%202026-b31b1b?style=flat-square) 🔥 **PhysEvent: Learning Physical Dynamics from Privileged Event Observations** [[Paper]](https://arxiv.org/abs/2612.30109)<br>
+  *Shuo Zhang, Tianlin Zhang, Guiqin Zhao, Hengtong Hu, Biyang Liu, Jianxin Huang, Yifei Qian, Fengxiang Yang, Yang Cai, Kongming Liang, Zhanyu Ma*
 - ![arXiv 2026](https://img.shields.io/badge/arXiv%202026-b31b1b?style=flat-square) 🔥 **PhySpark: Physics-Aligned Post-Training for Video World Models** [[Paper]](https://arxiv.org/abs/2612.08573)<br>
   *Deming Li, Shuang Wu, Yuke Zhu, Yilun Du, Hongyuan Yuan*
 - ![arXiv 2026](https://img.shields.io/badge/arXiv%202026-b31b1b?style=flat-square) 🔥 **PhysVideo: Physically Plausible Video Generation with Cross-View Geometry Guidance** [[Paper]](https://arxiv.org/abs/2603.18639)<br>
