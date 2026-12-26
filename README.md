@@ -121,7 +121,7 @@ Our own papers on physics-aware generation. Each one also appears in its categor
 | Evaluation | Benchmarks | 38 |
 |  | Automatic Evaluators, Critics and Detectors | 9 |
 |  | Datasets | 3 |
-| Physical Understanding in Video and World Models | | 19 |
+| Physical Understanding in Video and World Models | | 20 |
 | Related: Physical Understanding and Data for Generative Models | | 2 |
 
 ---
@@ -892,6 +892,8 @@ Analyses of what video generators, video encoders, and world models know about p
   *Chen Yang, Shenxiang Zeng, Haoyang Zhao, Zhouyuan Xu, Youquan He, Haoyu Li, Mingyi Deng, Jiansheng Fan, Chen Wang*
 - ![arXiv 2026](https://img.shields.io/badge/arXiv%202026-b31b1b?style=flat-square) 🔥 **Why Do Video Diffusion Models Violate Physics? Unveiling the Flaws in Attention Mechanisms** [[Paper]](https://arxiv.org/abs/2609.23658)<br>
   *Yueyan Li, Haibo Wang, Caixia Yuan, Xiaojie Wang*
+- ![arXiv 2026](https://img.shields.io/badge/arXiv%202026-b31b1b?style=flat-square) **Zero-shot World Models Are Developmentally Efficient Learners** [[Paper]](https://arxiv.org/abs/2604.10333) [[Code]](https://github.com/awwkl/ZWM)<br>
+  *Khai Loong Aw, Klemen Kotar, Wanhee Lee, Seungwoo Kim, Khaled Jedoui, Rahul Venkatesh, Lilian Naing Chen, Michael C. Frank, Daniel L. K. Yamins*
 - ![arXiv 2025](https://img.shields.io/badge/arXiv%202025-b31b1b?style=flat-square) 🔥 **Intuitive physics understanding emerges from self-supervised pretraining on natural videos** [[Paper]](https://arxiv.org/abs/2502.11831)<br>
   *Quentin Garrido, Nicolas Ballas, Mahmoud Assran, Adrien Bardes, Laurent Najman, Michael Rabbat, Emmanuel Dupoux, Yann LeCun*
 
