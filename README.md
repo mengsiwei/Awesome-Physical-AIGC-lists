@@ -23,6 +23,7 @@ If you know of work that should be listed, or a preprint that has since been acc
 
 ## News
 
+* [2026.12] 📌 Added: [Evo4D: Agentic Evolution of Seen & Unseen 4D Worlds for Video Generation](https://arxiv.org/abs/2612.45392) (arXiv 2026), by Shangzhe Di, Zeren Jiang, Junyu Xie, Dima Damen, Andrew Zisserman, Chuhan Zhang, Tengda Han.
 * [2026.12] 📌 Added: [PhyMem: Retrieved Predictive Memories for Physically Plausible Video Generation](https://arxiv.org/abs/2612.38532) (ICLR 2027), by Tianyi Li, Zhengyu Fang, Xiaoge Zhang, Kaiyu Tang, Huiyuan Chen, Yuzhong Chen, Zhimeng Jiang, Yuanxi Li, Jing Li.
 * [2026.12] 📌 Added: [PhysEvent: Learning Physical Dynamics from Privileged Event Observations](https://arxiv.org/abs/2612.30109) (arXiv 2026), by Shuo Zhang, Tianlin Zhang, Guiqin Zhao, Hengtong Hu, Biyang Liu, Jianxin Huang, Yifei Qian, Fengxiang Yang, Yang Cai, Kongming Liang, Zhanyu Ma.
 * [2026.12] 📌 Added: [EnactPhys: Executing Evolving Physical Processes in Video Diffusion](https://arxiv.org/abs/2612.29952) (ICLR 2027), by Zhaoyi Zhang, Sitong Fang, Jiayi Zhou, Yaodong Yang, Juntao Dai, Jiaming Ji, Boyuan Chen.
@@ -43,7 +44,7 @@ If you know of work that should be listed, or a preprint that has since been acc
 * [2026.12] 📌 Added: [FantasyEvo: Self-Evolving Harnesses for Physically Faithful Video Generation](https://arxiv.org/abs/2611.37090) (arXiv 2026), by Mingju Gao, Zhaoxu Sun, Fan Jiang, Ziyu Zhu, Mengchao Wang, Chiyu Wang, Qiyu Ding, Mu Xu, Hao Tang.
 * [2026.12] 📌 Added: [Particle Forcing: Guiding Spatio-Temporal Layouts, Learning Physics-Aware Generation](https://arxiv.org/abs/2611.37479) (arXiv 2026), by Liang Dong, Haowen Xu, Tieyue Yin, Yunfeng Wu, Jun Sun, Songhua Liu, Yingtian Zou.
 * [2026.11] 🏆 Our paper [When Physical Preferences Meet Semantic Constraints: Physical and Semantic Direct Preference Optimization for Text-to-Video Generation](https://arxiv.org/abs/2607.16947) (PSDPO) received the **Outstanding Paper Award** at ACM MM 2026.
-* [2026.11] 🔥 The list has been reorganized around a new taxonomy and now covers **319** papers, **192** of them published at top venues (2024 to 2027).
+* [2026.11] 🔥 The list has been reorganized around a new taxonomy and now covers **320** papers, **192** of them published at top venues (2024 to 2027).
 * [2025.04] 🔥 Our survey **Grounding Creativity in Physics: A Brief Survey of Physical Priors in AIGC** has been accepted by the IJCAI 2025 Survey Track.
 
 ## Our Work
@@ -109,7 +110,7 @@ Our own papers on physics-aware generation. Each one also appears in its categor
 |  | Physics Distilled from Generative Priors | 9 |
 |  | Physics-Aware 4D Scene Generation | 11 |
 |  | Fluids, Fire, Weather and Other Phenomena | 6 |
-| Physics-Aware Video Generation | Simulation-in-the-Loop and Explicit Dynamics | 24 |
+| Physics-Aware Video Generation | Simulation-in-the-Loop and Explicit Dynamics | 25 |
 |  | Physical Control Signals | 11 |
 |  | LLM/VLM Reasoning and Agentic Planning | 24 |
 |  | Physics-Aware Representations, Objectives and Data | 30 |
@@ -438,6 +439,8 @@ An explicit simulator or a learned dynamics module produces the motion, and the 
   *Hao Jin, Haoran Xie*
 - ![Preprint 2026](https://img.shields.io/badge/Preprint%202026-b31b1b?style=flat-square) 🔥 **Counterfactual Simulation-Guided Physical Reasoning for Physics-Based Video Generation** [[Paper]](https://scholar.google.com/scholar?q=%22Counterfactual+Simulation-Guided+Physical+Reasoning+for+Physics-Based+Video+Generation%22)<br>
   *Authors not yet public*
+- ![arXiv 2026](https://img.shields.io/badge/arXiv%202026-b31b1b?style=flat-square) 🔥 **Evo4D: Agentic Evolution of Seen & Unseen 4D Worlds for Video Generation** [[Paper]](https://arxiv.org/abs/2612.45392) [[Project]](https://jzr99.github.io/Evo4D/)<br>
+  *Shangzhe Di, Zeren Jiang, Junyu Xie, Dima Damen, Andrew Zisserman, Chuhan Zhang, Tengda Han*
 - ![arXiv 2026](https://img.shields.io/badge/arXiv%202026-b31b1b?style=flat-square) 🔥 **HiDream Video: Advancing Physical and Causal Intelligence from Native Generation to Agentic, Programmable, and Interactive Worlds** [[Paper]](https://arxiv.org/abs/2612.22396) [[Code]](https://github.com/HiDream-ai/API-World)<br>
   *Hao Ai, Qi Cai, Jingwen Chen, Yang Chen, Chengmin Gao, Zijian Gong, Dong Li, Yehao Li, Chang Liu, Tao Mei, Yingwei Pan, Yi Peng, Zhaofan Qiu, Zhen Shen, Leilei Shi, Liwu Xu, Jing Wang, Shipeng Wang, Yimeng Wang, Ting Yao, Kai Yu, Yiheng Zhang, Rui Zheng*
 - ![arXiv 2026](https://img.shields.io/badge/arXiv%202026-b31b1b?style=flat-square) 🔥 **IMPACT: Image-Conditioned Motion with Physics-Aware Collision and Trajectory Guidance for Video Generation** [[Paper]](https://arxiv.org/abs/2611.01372)<br>
