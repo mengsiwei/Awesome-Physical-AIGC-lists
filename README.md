@@ -23,6 +23,7 @@ If you know of work that should be listed, or a preprint that has since been acc
 
 ## News
 
+* [2026.12] 📌 Added: [PixelWorld: Physically Consistent Video Generation with Pixel Programming](https://arxiv.org/abs/2612.47147) (arXiv 2026), by Siyuan Ma, Ruotian Peng, Yuntian Wang, YuAn Wang, Yu Qi, Wenqian Zhang, Feiyang Liu, Cheng Ye, Yixuan Ye, Yatian Pang, Siyuan Wang, Zhen Liu, Yandong Wen, Weiyang Liu.
 * [2026.12] 📌 Added: [Evo4D: Agentic Evolution of Seen & Unseen 4D Worlds for Video Generation](https://arxiv.org/abs/2612.45392) (arXiv 2026), by Shangzhe Di, Zeren Jiang, Junyu Xie, Dima Damen, Andrew Zisserman, Chuhan Zhang, Tengda Han.
 * [2026.12] 📌 Added: [PhyMem: Retrieved Predictive Memories for Physically Plausible Video Generation](https://arxiv.org/abs/2612.38532) (ICLR 2027), by Tianyi Li, Zhengyu Fang, Xiaoge Zhang, Kaiyu Tang, Huiyuan Chen, Yuzhong Chen, Zhimeng Jiang, Yuanxi Li, Jing Li.
 * [2026.12] 📌 Added: [PhysEvent: Learning Physical Dynamics from Privileged Event Observations](https://arxiv.org/abs/2612.30109) (arXiv 2026), by Shuo Zhang, Tianlin Zhang, Guiqin Zhao, Hengtong Hu, Biyang Liu, Jianxin Huang, Yifei Qian, Fengxiang Yang, Yang Cai, Kongming Liang, Zhanyu Ma.
@@ -44,7 +45,7 @@ If you know of work that should be listed, or a preprint that has since been acc
 * [2026.12] 📌 Added: [FantasyEvo: Self-Evolving Harnesses for Physically Faithful Video Generation](https://arxiv.org/abs/2611.37090) (arXiv 2026), by Mingju Gao, Zhaoxu Sun, Fan Jiang, Ziyu Zhu, Mengchao Wang, Chiyu Wang, Qiyu Ding, Mu Xu, Hao Tang.
 * [2026.12] 📌 Added: [Particle Forcing: Guiding Spatio-Temporal Layouts, Learning Physics-Aware Generation](https://arxiv.org/abs/2611.37479) (arXiv 2026), by Liang Dong, Haowen Xu, Tieyue Yin, Yunfeng Wu, Jun Sun, Songhua Liu, Yingtian Zou.
 * [2026.11] 🏆 Our paper [When Physical Preferences Meet Semantic Constraints: Physical and Semantic Direct Preference Optimization for Text-to-Video Generation](https://arxiv.org/abs/2607.16947) (PSDPO) received the **Outstanding Paper Award** at ACM MM 2026.
-* [2026.11] 🔥 The list has been reorganized around a new taxonomy and now covers **320** papers, **192** of them published at top venues (2024 to 2027).
+* [2026.11] 🔥 The list has been reorganized around a new taxonomy and now covers **321** papers, **192** of them published at top venues (2024 to 2027).
 * [2025.04] 🔥 Our survey **Grounding Creativity in Physics: A Brief Survey of Physical Priors in AIGC** has been accepted by the IJCAI 2025 Survey Track.
 
 ## Our Work
@@ -112,7 +113,7 @@ Our own papers on physics-aware generation. Each one also appears in its categor
 |  | Fluids, Fire, Weather and Other Phenomena | 6 |
 | Physics-Aware Video Generation | Simulation-in-the-Loop and Explicit Dynamics | 25 |
 |  | Physical Control Signals | 11 |
-|  | LLM/VLM Reasoning and Agentic Planning | 24 |
+|  | LLM/VLM Reasoning and Agentic Planning | 25 |
 |  | Physics-Aware Representations, Objectives and Data | 30 |
 |  | Post-Training with Physics Rewards, Preferences and RL | 16 |
 |  | Inference-Time Guidance and Refinement | 8 |
@@ -527,6 +528,8 @@ A language or vision-language model reasons about the physical process (plans, k
   *Minh-Loi Nguyen, Xuan-Vu Le, Trung-Nghia Le, Tam V. Nguyen, Minh-Triet Tran, Thanh-Toan Do*
 - ![arXiv 2026](https://img.shields.io/badge/arXiv%202026-b31b1b?style=flat-square) 🔥 **PhysMRV: Physical Memory Retrieval and Verification for Physics Plausibility Reasoning** [[Paper]](https://arxiv.org/abs/2607.10190)<br>
   *Wenyuan Wang, Lianyu Hu, Hao Wang, Yang Liu*
+- ![arXiv 2026](https://img.shields.io/badge/arXiv%202026-b31b1b?style=flat-square) 🔥 **PixelWorld: Physically Consistent Video Generation with Pixel Programming** [[Paper]](https://arxiv.org/abs/2612.47147) [[Project]](https://spherelab.ai/PixelWorld) [[Code]](https://github.com/Sphere-AI-Lab/PixelWorld)<br>
+  *Siyuan Ma, Ruotian Peng, Yuntian Wang, YuAn Wang, Yu Qi, Wenqian Zhang, Feiyang Liu, Cheng Ye, Yixuan Ye, Yatian Pang, Siyuan Wang, Zhen Liu, Yandong Wen, Weiyang Liu*
 - ![arXiv 2026](https://img.shields.io/badge/arXiv%202026-b31b1b?style=flat-square) 🔥 **PSC-Gen: Physical Sequence Conditioning for Video Generation via Agentic Visual Planning** [[Paper]](https://arxiv.org/abs/2611.28756)<br>
   *Wonsik Shin, Jinju Jang, Junhoo Lee, Yeonjin Chang, Jimyeong Kim, Nojun Kwak*
 - ![arXiv 2026](https://img.shields.io/badge/arXiv%202026-b31b1b?style=flat-square) 🔥 **VideoCoCo: Code-as-CoT for Physically-Consistent Video Generation via an Agentic Dual-Engine System** [[Paper]](https://arxiv.org/abs/2607.27380)<br>
